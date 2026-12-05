@@ -1,36 +1,39 @@
+# 注意：本文件里带斜杠的目录规则一律用 / 锚定到仓库根目录，
+# 否则会连带忽略源码里的同名包（例如 src/main/java/com/jiudu/spacetime/config/）。
+
 # 构建产物
-build/
-out/
-bin/
-libs/
+/build/
+/out/
+/bin/
+/libs/
 *.class
 
 # 运行目录（开发测试用）
-run/
-runs/
+/run/
+/runs/
 
 # 本地环境
-.gradle/
+/.gradle/
 *.log
-logs/
-.fabric/
+/logs/
+/.fabric/
 local.properties
 
 # IDE
-.idea/
-.vscode/
+/.idea/
+/.vscode/
 *.iml
 *.ipr
 *.iws
-.project
-.classpath
-.settings/
-nbproject/
+/.project
+/.classpath
+/.settings/
+/nbproject/
 
 # 系统文件
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# 本地运行时配置（不要提交个人配置）
-config/
+# 本地运行时配置（只忽略仓库根目录的，不影响源码里的 config 包）
+/config/
