@@ -1,0 +1,76 @@
+name: Bug 反馈
+description: 报告崩溃、记录异常、回退失败等问题
+labels: [ bug ]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请尽量把下面的信息填全，尤其是日志和复现步骤，否则很难定位问题。
+
+  - type: input
+    id: mod-version
+    attributes:
+      label: 模组版本
+      description: 在模组列表里看到的版本号，或 jar 文件名
+      placeholder: 例如 1.0.5
+    validations:
+      required: true
+
+  - type: input
+    id: mc-version
+    attributes:
+      label: 游戏版本与加载器
+      description: Minecraft 版本、Fabric Loader 版本、Fabric API 版本
+      placeholder: 例如 1.20.1 / Loader 0.15.11 / Fabric API 0.92.2
+    validations:
+      required: true
+
+  - type: dropdown
+    id: side
+    attributes:
+      label: 运行环境
+      options:
+        - 单人游戏
+        - 多人服务器（服务端与客户端都装了）
+        - 多人服务器（只有客户端装了）
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 问题描述
+      description: 发生了什么，和你预期的不一样在哪里
+      placeholder: 例如：苦力怕炸完，聊天框没有出现提示
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 站在箱子旁边
+        2. 让苦力怕靠近
+        3. 苦力怕爆炸
+        4. 聊天框没有出现「点击回退」
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志
+      description: 请把 latest.log 或 crash-report 相关片段贴在这里。可在配置里把 debugLog 设为 true 后复现一次
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: 其他模组
+      description: 出现问题时装了哪些模组，尤其是也修改方块行为或爆炸逻辑的模组
+    validations:
+      required: false

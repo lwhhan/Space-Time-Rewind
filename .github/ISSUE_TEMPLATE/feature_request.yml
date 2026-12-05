@@ -1,0 +1,27 @@
+name: 功能建议
+description: 提出新功能或改进想法
+labels: [ enhancement ]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想解决什么问题
+      description: 描述使用场景，而不是直接描述方案
+      placeholder: 例如：服务器里玩家互相用 TNT 拆家，也想能回退
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: 你希望怎么实现
+      placeholder: 例如：加一个配置项，把玩家造成的破坏也纳入记录
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternative
+    attributes:
+      label: 你考虑过的替代方案
+    validations:
+      required: false

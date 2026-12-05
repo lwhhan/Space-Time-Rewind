@@ -1,0 +1,15 @@
+{
+  "retentionSeconds": 60,
+  "checkIntervalTicks": 10,
+  "chunkRadius": 1,
+  "creatureRadius": 24.0,
+  "creatureScanIntervalTicks": 10,
+  "chatNotify": true,
+  "joinNotify": true,
+  "notifyCooldownSeconds": 3,
+  "maxRecordsPerChunk": 4000,
+  "restoreBlockEntity": true,
+  "removeDroppedItemsOnUndo": true,
+  "scanDroppedItems": true,
+  "debugLog": false
+}
