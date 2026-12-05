@@ -48,7 +48,7 @@ Minecraft **1.20.1 / Fabric 双端模组**：持续记录玩家周围 **3×3 共
 
 ### 单人游戏
 1. 安装 Fabric Loader 0.15.0+ 和 Fabric API（1.20.1 对应版本）。
-2. 把 `spacetime-rewind-1.0.6.jar` 放进 `.minecraft/mods/`。
+2. 把 `spacetime-rewind-1.0.7.jar` 放进 `.minecraft/mods/`。
 3. 启动游戏，首次进入世界会在 `.minecraft/config/spacetime_rewind.json` 生成默认配置。
 
 单人游戏的内置服务端会自动加载本模组的服务端部分，**开箱即用，不需要额外配置**。
@@ -244,7 +244,7 @@ cd spacetime_rewind
 ./gradlew build          # Windows 用 gradlew.bat build
 ```
 
-产物：`build/libs/spacetime-rewind-1.0.6.jar`（同一个 jar 客户端和服务端通用）。
+产物：`build/libs/spacetime-rewind-1.0.7.jar`（同一个 jar 客户端和服务端通用）。
 
 国内网络如果卡在依赖下载，可参考 `gradle/wrapper/gradle-wrapper.properties` 里的腾讯云 Gradle 镜像，并在 `build.gradle` 的 `repositories` 里加阿里云 Maven 镜像。
 
@@ -319,7 +319,7 @@ spacetime_rewind/
 仓库已配置 GitHub Actions：
 
 - 推送到 `main` / `master` 或提 PR，会自动构建并上传 jar 作为构建产物
-- 推送形如 `v1.0.6` 的 tag，会自动构建并创建 Release，jar 作为附件发布
+- 推送形如 `v1.0.7` 的 tag，会自动构建并创建 Release，jar 作为附件发布
 
 手动发版流程：
 
@@ -327,9 +327,9 @@ spacetime_rewind/
 # 1. 改 gradle.properties 里的 mod_version
 # 2. 在 CHANGELOG.md 顶部加一节
 git add .
-git commit -m "chore: 发布 v1.0.6"
+git commit -m "chore: 发布 v1.0.7"
 git push
-git tag v1.0.6
-git push origin v1.0.6
+git tag v1.0.7
+git push origin v1.0.7
 ```
 
